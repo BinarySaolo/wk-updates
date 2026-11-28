@@ -41,6 +41,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "2.10.0",
+          "update_link": "https://raw.githubusercontent.com/BinarySaolo/wk-updates/main/window-keeper-2.10.0.xpi",
+          "update_hash": "sha256:7c57d3f99e3000120c23795e3ee47151068978ea744d7714371ad1ee9c5b7030",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
